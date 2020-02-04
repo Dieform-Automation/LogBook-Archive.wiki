@@ -1,5 +1,5 @@
 ## Front End
-- React (Next.js Toolkit)
+- React with TypeScript
 - Emotion (CSS-in-JS package)
 
 ## Back End
