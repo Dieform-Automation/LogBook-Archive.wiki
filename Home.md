@@ -11,3 +11,5 @@ LogBook is being developed by two software engineering students
 * Hamza Basrai (Project Manager/Front-End)
 * Amar Jasarbasic (Back-End)
 
+Our project proposal can be found [here.](https://docs.google.com/document/d/1Lv9gZL8NSsnoyeVvgAwJnI2ZRAbimtc6gxFAx8gZxFM/edit?usp=sharing)
+
