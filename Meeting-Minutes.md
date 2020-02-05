@@ -1,4 +1,17 @@
-## January 20th
+# February 3rd
+
+
+# January 27th
+- Fleshed out architecture decisions
+  - React, SQL, REST API in between 
+- Received access to Dieform GSuite
+- Discussed security/legal issues concerning application information
+### Tasks for Next Week
+- Document architecture in more detail on wiki
+- Research application hosting solutions for cloud/on-prem
+- Update wiki with risks
+
+# January 20th
 - Discussed initial project plans 
 - Decided on development release cycle (Phase release)
 - Started to break down project into milestones 
@@ -7,7 +20,9 @@
 - Add collaborators to GitHub Organization
 - Think about rough architecture 
 
-## January 27th
-- 
-
-## February 3rd
+# January 13th
+- Met with customer to understand project needs and scope
+- Created a weekly meeting schedule
+### Tasks for Next Week
+- Create Dieform Organization on GitHub
+- Think about development process and workflows
