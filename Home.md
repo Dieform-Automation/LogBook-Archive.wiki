@@ -12,5 +12,5 @@ LogBook is being developed by two software engineering students
 * Amar Jasarbasic (Back-End)
 
 # Project Proposal
-Our project proposal can be found [here.](https://docs.google.com/document/d/1Lv9gZL8NSsnoyeVvgAwJnI2ZRAbimtc6gxFAx8gZxFM/edit?usp=sharing)
+Our project proposal can be found [here.](https://github.com/Dieform-Automation/LogBook/wiki/Project-Proposal)
 
