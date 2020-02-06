@@ -1,5 +1,5 @@
 # February 3rd
-
+- Unable to meet with client this week due to scheduling issues
 
 # January 27th
 - Fleshed out architecture decisions
