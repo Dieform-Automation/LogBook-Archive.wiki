@@ -1,3 +1,14 @@
+# February 17th
+- Discussed more detailed definition of MVP
+  - Receiving Parts
+  - Shipping Parts
+  - Inventory Management
+- Determined the basic model entities required
+### Tasks for Next Week
+- Document software modules on wiki
+- Refine [phases](https://github.com/Dieform-Automation/LogBook/wiki/Phase-Releases) to incorporate new project information
+- Create more user stories for next sprint
+
 # February 3rd
 - Unable to meet with client this week due to scheduling issues
 
