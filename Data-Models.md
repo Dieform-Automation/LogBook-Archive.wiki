@@ -13,3 +13,5 @@
 - Order ID
 - Part ID
 - Quantity
+
+Diagram: https://drawsql.app/talentboard/diagrams/logbook-schema
